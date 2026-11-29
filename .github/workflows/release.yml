@@ -23,7 +23,7 @@ jobs:
           ref: ${{ github.ref_name }}
           persist-credentials: true # Needed by the release/push step
       - name: Create GitHub Release
-        uses: open-resource-discovery/github-release@2d8817b7382966b490d5c78125d97da14ee918bc # main
+        uses: open-resource-discovery/github-release@edbbe2a9bdd9ee1eb5e389cebb1982b90c64a92c # main
         with:
           tag-template: "v<version>"
           version: ${{ env.TARGET_RELEASE_VERSION }}
